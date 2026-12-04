@@ -222,7 +222,7 @@ function renderTimeline(){
    ["",F,"2026",T('Máster en IA para la Gestión Empresarial','Master\'s in AI for Business Management'),"EUDE Business School · España - "+T('Agosto 2026','August 2026'),
     [T('IA generativa aplicada a la gestión.','Generative AI applied to management.')],true,false],
    ["2026",F," ",T('Actualización profesional','Professional development'),"",
-    [T('Scrum Fundamentals Certified (SFC). - Agosto 2026','Scrum Fundamentals Certified (SFC). - August 2026'),T('ITIL 4 Foundation (CPIC). - Nov. 2026','ITIL 4 Foundation (CPIC). - Nov. 2026')],false,false],
+    [T('ITIL 4 Foundation (CPIC). - Noviembre. 2026','ITIL 4 Foundation (CPIC). - November. 2026'),T('Scrum Fundamentals Certified (SFC). - Agosto. 2026','Scrum Fundamentals Certified (SFC). - August. 2026')],false,false],
    [T('Hoy','Today'),F,'',T('Actualmente cursando','Currently studying'),'',
     ['Cloud Computing Foundations - Google',T('Formación en Claude y ChatGPT','Training in Claude and ChatGPT'),T('Inglés','English')],true,false],
    [T('Hoy','Today'),X,'',T('Mi siguiente paso','My next step'),'',
